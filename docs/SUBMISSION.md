@@ -1,7 +1,6 @@
-# Forge '26 submission — copy-paste text
+# Forge '26 submission
 
 Theme: **Climate, Resource Infrastructure & Global Supply Resilience**
-Each block below is plain text, ready to paste into the matching form field.
 
 ---
 
@@ -77,7 +76,7 @@ One KVK worker can monitor hundreds of plots, getting alerts only where action i
 
 | Field | Value |
 |---|---|
-| Live prototype link | https://20-207-206-244.sslip.io |
+| Live prototype link | https://20-207-206-244.sslip.io | (deployment taken out by me to save cloud costs)
 | Demo video link | https://youtu.be/zi48UsYoi1M  (tip for viewers: ⚙ Settings → Quality → 1080p) |
 | Public GitHub | https://github.com/KrisKeshav/khetdrishti |
 | Presentation / pitch deck link | https://docs.google.com/presentation/d/1bZqWbX9xAiVZ-QRc8e0sADihvakE9EWr/edit?usp=sharing |
